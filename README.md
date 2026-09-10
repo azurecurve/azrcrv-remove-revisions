@@ -34,6 +34,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 1.2.8](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.2.8)
+
+* Fix namepsace issue in azurecurve-menu-populate.
+
 ### [Version 1.2.7](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.2.7)
 
 * Update readme.md and remove readme.txt (not required for ClassicPress).

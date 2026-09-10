@@ -6,7 +6,7 @@
 /**
  * Declare the Namespace.
  */
-namespace azurecurve\RemvoeRevisions;
+namespace azurecurve\RemoveRevisions;
 
 /**
  * Prevent direct access.
