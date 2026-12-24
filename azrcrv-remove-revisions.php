@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Remove Revisions
  * Description:		Remove old post revisions over the specified months old.
- * Version:			1.2.8
+ * Version:			1.2.9
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve

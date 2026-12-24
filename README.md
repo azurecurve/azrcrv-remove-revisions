@@ -34,81 +34,85 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
-### [Version 1.2.8](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.2.8)
+### [Version 1.2.9](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.2.9)
+
+* Update UpdateClient.class.php to 2.6.0.
+
+### [Version 1.2.8](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.2.8)
 
 * Fix namepsace issue in azurecurve-menu-populate.
 
-### [Version 1.2.7](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.2.7)
+### [Version 1.2.7](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.2.7)
 
 * Update readme.md and remove readme.txt (not required for ClassicPress).
 * Update azurecurve menu.
 
-### [Version 1.2.6](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.2.6)
+### [Version 1.2.6](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.2.6)
 
 * Upgrade UpdateClient.
 * Update azurecurve plugins list.
 * Replace jquery with vanilla js.
 
-### [Version 1.2.5](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.2.5)
+### [Version 1.2.5](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.2.5)
 
 * Update plugin header for compatibility with ClasssicPress v2.
 
-### [Version 1.2.4](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.2.4)
+### [Version 1.2.4](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.2.4)
 
 * Update plugin header and readme for compatibility with ClassicPress Directory v2.
 * Update Update Manager to version 2.5.0.
 
-### [Version 1.2.3](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.2.3)
+### [Version 1.2.3](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.2.3)
 
 * Update readme file for compatibility with ClassicPress Directory.
 
-### [Version 1.2.2](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.2.2)
+### [Version 1.2.2](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.2.2)
 
 * Fix Update Manager View Details link (contributed by xxsimoxx).
 * Fix bug with display of plugin action link.
 
-### [Version 1.2.1](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.2.1)
+### [Version 1.2.1](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.2.1)
 
 * Fix missing constants.
 
-### [Version 1.2.0](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.2.0)
+### [Version 1.2.0](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.2.0)
 
 * Update plugin list.
 * Remove revisions from list of post types which are eligible for having revisions removed.
 * Remove jQuery which should not have been included.
 * Fix incorrect update server path; **plugin will need to be manually updated if 1.1.0 was installed.
 
-### [Version 1.1.0](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.1.0)
+### [Version 1.1.0](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.1.0)
 
 * Refactor code to improve maintainability.
 * Update language file.
 * Update Update Manager to version 2.4.3.
 * Add option of selecting range of days/months (was previously only months).
 
-### [Version 1.0.5](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.0.5)
+### [Version 1.0.5](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.0.5)
 
 * Update readme files.
 * Update language template.
 * Fix bug with azurecurve menu.
 
-### [Version 1.0.4](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.0.4)
+### [Version 1.0.4](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.0.4)
 
 * Update azurecurve menu.
 * Update readme files.
 
-### [Version 1.0.3](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.0.3)
+### [Version 1.0.3](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.0.3)
 
 * Fix bug with plugin icon and banner not displaying.
 
-### [Version 1.0.2](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.0.2)
+### [Version 1.0.2](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.0.2)
 
 * Fix version number issue.
 
-### [Version 1.0.1](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.0.1)
+### [Version 1.0.1](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.0.1)
 
 * Fix incorrect text domain.
 
-### [Version 1.0.0](https://github.com/azurecurve/azrcrv-remove-revisions/releases/v1.0.0)
+### [Version 1.0.0](https://github.com/azurecurve/azrcrv-remove-revisions/releases/tag/v1.0.0)
 
 * Initial release.
 
